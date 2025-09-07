@@ -8,3 +8,4 @@
 * PRs should always target DEV, squash commits if possible
 * PR title should be the ticket title
 * PRs should have two approvals, one from a colleague and one from one of the mentors
+* If the PR is not 100% done & ready, it should be draft
